@@ -103,11 +103,11 @@
 | [vercel-labs/openreview](https://github.com/vercel-labs/openreview) | 1.7k | 由 Vercel 驱动的开源、自托管 AI 代码审查机器人 | [SAFE](https://agentskillshub.top/skill/vercel-labs/openreview/) |
 | [villesau/ai-codereviewer](https://github.com/villesau/ai-codereviewer) | 1.1k | AI Code Reviewer：使用 OpenAI 的 GPT-4 API 为 pull request 提供代码审查反馈和建议，提升代码质量并节省开发时间。 | [SAFE](https://agentskillshub.top/skill/villesau/ai-codereviewer/) |
 | [Nikita-Filonov/ai-review](https://github.com/Nikita-Filonov/ai-review) | 620 | GitHub、GitLab、Bitbucket Cloud、Bitbucket Server、Azure DevOps、Gitea 的 AI 代码审查工具 | [SAFE](https://agentskillshub.top/skill/Nikita-Filonov/ai-review/) |
-| [Nayjest/Gito](https://github.com/Nayjest/Gito) | 482 | 使用大语言模型进行代码审查，检测高置信度、高影响的问题，如安全漏洞、错误和可维护性问题。 | [SAFE](https://agentskillshub.top/skill/Nayjest/Gito/) |
+| [Nayjest/Gito](https://github.com/Nayjest/Gito) | 483 | 使用大语言模型进行代码审查，检测高置信度、高影响的问题，如安全漏洞、错误和可维护性问题。 | [SAFE](https://agentskillshub.top/skill/Nayjest/Gito/) |
 | [cirolini/genai-code-review](https://github.com/cirolini/genai-code-review) | 373 | 使用 LLM 审查 Pull Request 差异并在 PR 中发布评论的 GitHub Action | [SAFE](https://agentskillshub.top/skill/cirolini/genai-code-review/) |
 | [sturdy-dev/codeball-action](https://github.com/sturdy-dev/codeball-action) | 327 | Codeball – 发现代码错误并加快审查流程的 AI 代码审查工具 | [SAFE](https://agentskillshub.top/skill/sturdy-dev/codeball-action/) |
 | [gitbito/bitoai](https://github.com/gitbito/bitoai) | 298 | 在 GitHub、GitLab、Bitbucket pull requests 或 IDE 中获取代码库感知的反馈。 | [SAFE](https://agentskillshub.top/skill/gitbito/bitoai/) |
-| [Cloudflare-Studio/ask-bonk](https://github.com/Cloudflare-Studio/ask-bonk) | 272 | Bonk 是基于 Cloudflare Workers 和 OpenCode 的代码与文档 agent，可代你构建、审查和分流。 | [SAFE](https://agentskillshub.top/skill/Cloudflare-Studio/ask-bonk/) |
+| [Cloudflare-Studio/ask-bonk](https://github.com/Cloudflare-Studio/ask-bonk) | 273 | Bonk 是基于 Cloudflare Workers 和 OpenCode 的代码与文档 agent，可代你构建、审查和分流。 | [SAFE](https://agentskillshub.top/skill/Cloudflare-Studio/ask-bonk/) |
 | [truongnh1992/gemini-ai-code-reviewer](https://github.com/truongnh1992/gemini-ai-code-reviewer) | 260 | 使用 Google Gemini AI 自动审查 Pull Request 的 GitHub Action | [SAFE](https://agentskillshub.top/skill/truongnh1992/gemini-ai-code-reviewer/) |
 | [spherical-up/Easy-AI-CodeReview](https://github.com/spherical-up/Easy-AI-CodeReview) | 246 | Code Review 工具，提供智能比对、注释建议、变更摘要和代码质量提示，帮助理解提交内容并发现潜在问题。 | [SAFE](https://agentskillshub.top/skill/spherical-up/Easy-AI-CodeReview/) |
 | [flows-network/github-pr-summary](https://github.com/flows-network/github-pr-summary) | 229 | 使用 LLM 总结和审查 GitHub Pull Request | [SAFE](https://agentskillshub.top/skill/flows-network/github-pr-summary/) |
@@ -132,8 +132,8 @@
 | [aryanbrite/openrabbit](https://github.com/aryanbrite/openrabbit) | 62 | 免费、完全在 GitHub Actions 中运行的 AI PR 审查工具，无需托管。 | [SAFE](https://agentskillshub.top/skill/aryanbrite/openrabbit/) |
 | [Aestheticsuraj234/chai-ai-code-reviewer](https://github.com/Aestheticsuraj234/chai-ai-code-reviewer) | 58 | Chai AI Code Reviewer 自动分析 GitHub PR 变更，使用 Next.js、向量搜索、Vercel AI SDK 和 OpenRou… | [SAFE](https://agentskillshub.top/skill/Aestheticsuraj234/chai-ai-code-reviewer/) |
 | [Factory-AI/droid-code-review](https://github.com/Factory-AI/droid-code-review) | 55 | Droid 代码审查 | [SAFE](https://agentskillshub.top/skill/Factory-AI/droid-code-review/) |
-| [ellenhp/auditlm](https://github.com/ellenhp/auditlm) | 53 | 可自行托管的 AI 代码审查工具，适用于 Forgejo | [SAFE](https://agentskillshub.top/skill/ellenhp/auditlm/) |
-| [electricsheephq/evaos-code-review-bot-neondiff](https://github.com/electricsheephq/evaos-code-review-bot-neondiff) | 45 | NeonDIFF 是面向团队的本地优先 AI PR 审查工具，可审查代码并补充问题信息，无需将每个 diff 交给托管审查 SaaS。 | [SAFE](https://agentskillshub.top/skill/electricsheephq/evaos-code-review-bot-neondiff/) |
+| [ellenhp/auditlm](https://github.com/ellenhp/auditlm) | 54 | 可自行托管的 AI 代码审查工具，适用于 Forgejo | [SAFE](https://agentskillshub.top/skill/ellenhp/auditlm/) |
+| [electricsheephq/evaos-code-review-bot-neondiff](https://github.com/electricsheephq/evaos-code-review-bot-neondiff) | 46 | NeonDIFF 是面向团队的本地优先 AI PR 审查工具，可审查代码并补充问题信息，无需将每个 diff 交给托管审查 SaaS。 | [SAFE](https://agentskillshub.top/skill/electricsheephq/evaos-code-review-bot-neondiff/) |
 | [selimozten/elek](https://github.com/selimozten/elek) | 19 | 仅供审查的 GitHub PR AI 代码审查，可行内评论但不能批准、合并或关闭。 | [SAFE](https://agentskillshub.top/skill/selimozten/elek/) |
 | [diffpal/diffpal](https://github.com/diffpal/diffpal) | 9 | 开源、不绑定提供商的拉取请求 AI 审查工具。 | [SAFE](https://agentskillshub.top/skill/diffpal/diffpal/) |
 
@@ -156,19 +156,19 @@
 | [amElnagdy/guard-skills](https://github.com/amElnagdy/guard-skills) | 1.3k | 为 coding agents 提供守护 skill，检测代码、测试和文档中的 AI 生成问题 | [SAFE](https://agentskillshub.top/skill/amElnagdy/guard-skills/) |
 | [hamelsmu/claude-review-loop](https://github.com/hamelsmu/claude-review-loop) | 735 | Claude Code 插件：使用 Codex 的自动化代码审查循环 | [SAFE](https://agentskillshub.top/skill/hamelsmu/claude-review-loop/) |
 | [AsyncFuncAI/AsyncReview](https://github.com/AsyncFuncAI/AsyncReview) | 462 | 受 DevinReview 启发的开源智能体代码审查工具，使用 Recursive Language Models（RLM） | [SAFE](https://agentskillshub.top/skill/AsyncFuncAI/AsyncReview/) |
-| [greptileai/skills](https://github.com/greptileai/skills) | 446 | 用于检查 PR 审查评论、状态检查和描述完整性的 agent skill | [SAFE](https://agentskillshub.top/skill/greptileai/skills/) |
+| [greptileai/skills](https://github.com/greptileai/skills) | 448 | 用于检查 PR 审查评论、状态检查和描述完整性的 agent skill | [SAFE](https://agentskillshub.top/skill/greptileai/skills/) |
 | [vikingmute/review-forge](https://github.com/vikingmute/review-forge) | 225 | review-forge 是用于结构化、可审计代码审查流程的 Agent Skill | [SAFE](https://agentskillshub.top/skill/vikingmute/review-forge/) |
 | [Continuum-AI-Corp/Orca-Code-Review](https://github.com/Continuum-AI-Corp/Orca-Code-Review) | 197 | OrcaCode Review——开源代码审查工具。多模型审查、合并门禁，无标记。仅支付推理费用。 | [SAFE](https://agentskillshub.top/skill/Continuum-AI-Corp/Orca-Code-Review/) |
 | [fivetaku/insane-review](https://github.com/fivetaku/insane-review) | 128 | 在 Claude Code 中使用 GPT-5.5 Pro（仅网页端，无 API），用 repomix 打包代码并发送至 ChatGPT Pro 获取审查结果… | [SAFE](https://agentskillshub.top/skill/fivetaku/insane-review/) |
 | [win4r/agent-skills-code-review-router](https://github.com/win4r/agent-skills-code-review-router) | 123 | 根据技术栈、复杂度和变更特征，在 Gemini CLI 与 Codex CLI 间分配代码审查的 Agent Skill。 | [SAFE](https://agentskillshub.top/skill/win4r/agent-skills-code-review-router/) |
-| [nathankim0/clean-architecture-skills](https://github.com/nathankim0/clean-architecture-skills) | 118 | 用于依据 Clean Architecture 原则审查和设计代码的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/nathankim0/clean-architecture-skills/) |
+| [nathankim0/clean-architecture-skills](https://github.com/nathankim0/clean-architecture-skills) | 120 | 用于依据 Clean Architecture 原则审查和设计代码的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/nathankim0/clean-architecture-skills/) |
 | [rediga/Salesforce-Code-Review-Agent](https://github.com/rediga/Salesforce-Code-Review-Agent) | 106 | Salesforce DX 代码审查：Apex、LWC、Flows、安全性（CRUD/FLS）、governors 和 Bugbot。 | [SAFE](https://agentskillshub.top/skill/rediga/Salesforce-Code-Review-Agent/) |
 | [w1ckedxt/cynical-sally](https://github.com/w1ckedxt/cynical-sally) | 103 | 面向 Claude Code、Cursor、Windsurf 和终端的代码审查：评分、证据支持的问题与可用修复方案。 | [SAFE](https://agentskillshub.top/skill/w1ckedxt/cynical-sally/) |
 | [akkie76/code-review-skills](https://github.com/akkie76/code-review-skills) | 94 | 基于证据的 Codex 和 Claude Code 代码审查技能 | [SAFE](https://agentskillshub.top/skill/akkie76/code-review-skills/) |
 | [mberneti/clab](https://github.com/mberneti/clab) | 55 | 开源 Claude skill，用于自动审查 GitLab MR，支持可配置 lint 规则、语义分析和行内评论。 | [SAFE](https://agentskillshub.top/skill/mberneti/clab/) |
 | [aidankinzett/claude-git-pr-skill](https://github.com/aidankinzett/claude-git-pr-skill) | 54 | Claude Code 的 GitHub PR 审查 skill，支持待处理审查、代码建议和用户批准流程 | [SAFE](https://agentskillshub.top/skill/aidankinzett/claude-git-pr-skill/) |
 | [turingmindai/turingmind-code-review](https://github.com/turingmindai/turingmind-code-review) | 50 | Claude Code 代码审查 skill | [SAFE](https://agentskillshub.top/skill/turingmindai/turingmind-code-review/) |
-| [Aurite-ai/agent-verifier](https://github.com/Aurite-ai/agent-verifier) | 46 | Agent Verifier 是在发布前按组织政策、代码质量、安全要求和框架最佳实践验证代码的 coding agent skill，支持 Claude Co… | [SAFE](https://agentskillshub.top/skill/Aurite-ai/agent-verifier/) |
+| [Aurite-ai/agent-verifier](https://github.com/Aurite-ai/agent-verifier) | 47 | Agent Verifier 是在发布前按组织政策、代码质量、安全要求和框架最佳实践验证代码的 coding agent skill，支持 Claude Co… | [SAFE](https://agentskillshub.top/skill/Aurite-ai/agent-verifier/) |
 | [drafthq/draft](https://github.com/drafthq/draft) | 40 | Claude Code、Cursor、GitHub Copilot、Gemini 的上下文驱动开发插件 | [SAFE](https://agentskillshub.top/skill/drafthq/draft/) |
 | [SomeStay07/code-review-agent](https://github.com/SomeStay07/code-review-agent) | 30 | Claude Code 代码审查 agent。单个 .md 文件，涵盖 14 类审查、4 个严重级别、自动修复和 OWASP 安全检查。零依赖。 | [SAFE](https://agentskillshub.top/skill/SomeStay07/code-review-agent/) |
 | [Lykhoyda/ask-llm](https://github.com/Lykhoyda/ask-llm) | 20 | 用于 AI 间协作的 MCP server，连接 Claude、Gemini、Codex 和其他 LLM，进行代码审查、征求第二意见和讨论计划 | [SAFE](https://agentskillshub.top/skill/Lykhoyda/ask-llm/) |
@@ -193,14 +193,14 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 57.7k | 混合架构代码审查工具：确定性流水线+LLM Agent，支持行级评论、多语言规则集及OpenAI和Anthropic兼容接口。 | [SAFE](https://agentskillshub.top/skill/alibaba/open-code-review/) |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 58.0k | 混合架构代码审查工具：确定性流水线+LLM Agent，支持行级评论、多语言规则集及OpenAI和Anthropic兼容接口。 | [SAFE](https://agentskillshub.top/skill/alibaba/open-code-review/) |
 | [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | 33.0k | 本地优先的代码智能图，支持 MCP 和 CLI，持久化映射代码库，让 AI 编程工具读取相关代码。 | [SAFE](https://agentskillshub.top/skill/tirth8205/code-review-graph/) |
 | [kenn-io/roborev](https://github.com/kenn-io/roborev) | 1.8k | 面向 agent 的持续后台代码审查数据库，追踪每行生成代码的责任归属。 | [SAFE](https://agentskillshub.top/skill/kenn-io/roborev/) |
-| [sashiko-dev/sashiko](https://github.com/sashiko-dev/sashiko) | 1.5k | 基于 agent 的 Linux Kernel 代码变更审查 | [SAFE](https://agentskillshub.top/skill/sashiko-dev/sashiko/) |
+| [sashiko-dev/sashiko](https://github.com/sashiko-dev/sashiko) | 1.6k | 基于 agent 的 Linux Kernel 代码变更审查 | [SAFE](https://agentskillshub.top/skill/sashiko-dev/sashiko/) |
 | [HexmosTech/git-lrc](https://github.com/HexmosTech/git-lrc) | 1.5k | 微型 AI 代码审查，随 Git 提交运行 | [SAFE](https://agentskillshub.top/skill/HexmosTech/git-lrc/) |
 | [Gentleman-Programming/gentleman-guardian-angel](https://github.com/Gentleman-Programming/gentleman-guardian-angel) | 1.4k | Gentleman Guardian Angel (gga)：支持 Claude、Gemini、Codex 和 Ollama 的 AI 代码审查工具，用于执行… | [SAFE](https://agentskillshub.top/skill/Gentleman-Programming/gentleman-guardian-angel/) |
 | [persiyanov/herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) | 1.0k | 在终端窗格审查 coding agent 的差异，并将逐行评论发送回 Claude Code、Codex、OpenCode 或 Pi。herdr 插件。 | [SAFE](https://agentskillshub.top/skill/persiyanov/herdr-reviewr/) |
-| [nilbuild/diffity](https://github.com/nilbuild/diffity) | 928 | 用于审查你或 agent 编写代码的 Mac 应用，支持 Claude 参与。 | [SAFE](https://agentskillshub.top/skill/nilbuild/diffity/) |
+| [nilbuild/diffity](https://github.com/nilbuild/diffity) | 930 | 用于审查你或 agent 编写代码的 Mac 应用，支持 Claude 参与。 | [SAFE](https://agentskillshub.top/skill/nilbuild/diffity/) |
 | [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) | 709 | 基于 TypeSafe Jev 构建的分阶段代码审查工作流和本地仪表板。 | [SAFE](https://agentskillshub.top/skill/devagrawal09/jev-review/) |
 | [taovc/pr-cockpit](https://github.com/taovc/pr-cockpit) | 485 | 本地 AI PR 工作台：在隔离的 Git worktree 中进行 Claude/Codex 审查，GitHub 评论需人工审核 | [SAFE](https://agentskillshub.top/skill/taovc/pr-cockpit/) |
 | [imbue-ai/vet](https://github.com/imbue-ai/vet) | 471 | 发现值得关注的问题。 | [SAFE](https://agentskillshub.top/skill/imbue-ai/vet/) |
@@ -229,7 +229,7 @@
 | [kunkka19xx/lgtm](https://github.com/kunkka19xx/lgtm) | 75 | 说 LGTM 前先阅读 agent 写的内容。用 Zig 编写的快速 TUI，支持 vim 操作审查代码。 | [CAUTION](https://agentskillshub.top/skill/kunkka19xx/lgtm/) |
 | [simion/reviewd](https://github.com/simion/reviewd) | 72 | 本地 AI pull request 审查工具，直接在终端审查 GitHub 和 BitBucket PR，支持 Claude Code、Gemini 和 C… | [SAFE](https://agentskillshub.top/skill/simion/reviewd/) |
 | [bobmatnyc/ai-code-review](https://github.com/bobmatnyc/ai-code-review) | 56 | 支持 Gemini、Claude、OpenAI 的 AI 代码审查 CLI，含语义分块、7 种审查类型、多语言、交互式修复和开发者 skill 评估。 | [SAFE](https://agentskillshub.top/skill/bobmatnyc/ai-code-review/) |
-| [DiffoHQ/diffo](https://github.com/DiffoHQ/diffo) | 53 | 面向 AI 时代的本地实时代码审查，阅读 agent 编写的内容并直接反馈 | [SAFE](https://agentskillshub.top/skill/DiffoHQ/diffo/) |
+| [DiffoHQ/diffo](https://github.com/DiffoHQ/diffo) | 54 | 面向 AI 时代的本地实时代码审查，阅读 agent 编写的内容并直接反馈 | [SAFE](https://agentskillshub.top/skill/DiffoHQ/diffo/) |
 | [kodehash/katichai](https://github.com/kodehash/katichai) | 52 | 具备上下文感知和 AI 辅助的代码审查 CLI 工具，避免生成多余代码、检测重复逻辑、落实架构模式并保障工程质量 | [CAUTION](https://agentskillshub.top/skill/kodehash/katichai/) |
 | [giorgiop/AICodePal](https://github.com/giorgiop/AICodePal) | 51 | AI 管理的开源代码审查与辅助工具，帮助开发者编写更高效、更安全的代码。 | [SAFE](https://agentskillshub.top/skill/giorgiop/AICodePal/) |
 | [ScanLineDev/scanline](https://github.com/ScanLineDev/scanline) | 50 | 代码审查：在 CLI 中运行 Scanline，查找竞态条件、逻辑错误、安全风险和优化点 | [SAFE](https://agentskillshub.top/skill/ScanLineDev/scanline/) |
@@ -237,14 +237,14 @@
 | [killop/code-review-skill](https://github.com/killop/code-review-skill) | 50 | Code Review Skill：用于通用代码工程的定期代码质量审查。 | [SAFE](https://agentskillshub.top/skill/killop/code-review-skill/) |
 | [xieziyu/duetlens](https://github.com/xieziyu/duetlens) | 49 | 在 macOS 上与 Codex agent 协作审查 PR 或本地分支，可询问任意代码行而非只读结果。 | [SAFE](https://agentskillshub.top/skill/xieziyu/duetlens/) |
 | [get-tmonier/argot](https://github.com/get-tmonier/argot) | 48 | 基于代码仓库历史构建的统计代码分析器。 | [SAFE](https://agentskillshub.top/skill/get-tmonier/argot/) |
-| [raye-deng/open-code-review](https://github.com/raye-deng/open-code-review) | 42 | AI生成代码质量门禁，检测虚构包、幽灵依赖、过时API等，提供MCP Server、CLI和CI/CD Action。 | [SAFE](https://agentskillshub.top/skill/raye-deng/open-code-review/) |
+| [raye-deng/open-code-review](https://github.com/raye-deng/open-code-review) | 43 | AI生成代码质量门禁，检测虚构包、幽灵依赖、过时API等，提供MCP Server、CLI和CI/CD Action。 | [SAFE](https://agentskillshub.top/skill/raye-deng/open-code-review/) |
 | [WillNigri/Agentic-Tool-Optimization](https://github.com/WillNigri/Agentic-Tool-Optimization) | 34 | 本地优先的多运行时 AI 驾驶舱（CLI + 桌面端 + MCP）。作战室、审查回执、开放的多模型编码基准。MIT。 | [SAFE](https://agentskillshub.top/skill/WillNigri/Agentic-Tool-Optimization/) |
-| [amix/dunk](https://github.com/amix/dunk) | 31 | 在终端 UI 中审查 diff、添加行内评论，并让 coding agents 修复问题 | [SAFE](https://agentskillshub.top/skill/amix/dunk/) |
+| [amix/dunk](https://github.com/amix/dunk) | 32 | 在终端 UI 中审查 diff、添加行内评论，并让 coding agents 修复问题 | [SAFE](https://agentskillshub.top/skill/amix/dunk/) |
 | [matheusfillipe/diffler](https://github.com/matheusfillipe/diffler) | 30 | 面向 AI 编程 agent 的终端代码审查，支持实时 diff、评论回复、PR review 和内置 MCP。 | [SAFE](https://agentskillshub.top/skill/matheusfillipe/diffler/) |
 | [logi-cmd/agent-guardrails](https://github.com/logi-cmd/agent-guardrails) | 28 | 在合并前检查 AI 生成的代码变更：范围、验证、风险、审查证据及可选的 Verity 凭证。 | [SAFE](https://agentskillshub.top/skill/logi-cmd/agent-guardrails/) |
 | [ispuppy/ai-pre-commit-reviewer](https://github.com/ispuppy/ai-pre-commit-reviewer) | 25 | AI 驱动的 Git pre-commit hook，按自定义规则自动进行代码审查。 | [SAFE](https://agentskillshub.top/skill/ispuppy/ai-pre-commit-reviewer/) |
 | [ahoybuoy/buoy](https://github.com/ahoybuoy/buoy) | 21 | 代码设计系统守护工具，检测 React/Vue/Tailwind 偏离并自动审查 PR。开源项目免费。 | [SAFE](https://agentskillshub.top/skill/ahoybuoy/buoy/) |
-| [itsmesherry/claude-audit](https://github.com/itsmesherry/claude-audit) | 16 | AI 代码库审计工具。使用 Claude。 | [CAUTION](https://agentskillshub.top/skill/itsmesherry/claude-audit/) |
+| [itsmesherry/claude-audit](https://github.com/itsmesherry/claude-audit) | 17 | AI 代码库审计工具。使用 Claude。 | [CAUTION](https://agentskillshub.top/skill/itsmesherry/claude-audit/) |
 | [CommitBrief/commitbrief](https://github.com/CommitBrief/commitbrief) | 13 | 本地 LLM 代码审查 CLI：在终端审查已暂存/未暂存更改、任意 git diff 范围或 GitHub PR | [SAFE](https://agentskillshub.top/skill/CommitBrief/commitbrief/) |
 | [umitkavala/revet](https://github.com/umitkavala/revet) | 12 | 代码审查 agent | [SAFE](https://agentskillshub.top/skill/umitkavala/revet/) |
 | [DanielT777/sieve](https://github.com/DanielT777/sieve) | 11 | 在进入代码库前筛掉 AI 垃圾代码，为 AI 生成代码提供结构化人工审查流程。 | [SAFE](https://agentskillshub.top/skill/DanielT777/sieve/) |
@@ -277,8 +277,8 @@
 | [google/mantis](https://github.com/google/mantis) | 2.9k | 面向 AI 编程代理的模块化、与技术栈无关的工具包，可自主发现、复现并修复漏洞。 | [SAFE](https://agentskillshub.top/skill/google/mantis/) |
 | [arm/metis](https://github.com/arm/metis) | 903 | Metis 是一个开源的 AI 驱动安全代码审查工具 | [SAFE](https://agentskillshub.top/skill/arm/metis/) |
 | [agentgg-dev/agentgg](https://github.com/agentgg-dev/agentgg) | 474 | 开源智能体 SAST，支持分析代码仓库或 PR diff，并可自选模型。 | [SAFE](https://agentskillshub.top/skill/agentgg-dev/agentgg/) |
-| [tanviet12/vbsec](https://github.com/tanviet12/vbsec) | 350 | 适用于 Claude Code、Codex 和 Antigravity 的安全扫描 skill，发现 AI 编写代码中 21 种常见漏洞并说明修复方法。 | [SAFE](https://agentskillshub.top/skill/tanviet12/vbsec/) |
-| [AgriciDaniel/claude-cybersecurity](https://github.com/AgriciDaniel/claude-cybersecurity) | 298 | 面向 Claude Code 的 AI 网络安全代码审查 skill，含 8 个专用 agent，支持 OWASP 2025、CWE Top 25、MITRE… | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-cybersecurity/) |
+| [tanviet12/vbsec](https://github.com/tanviet12/vbsec) | 361 | 适用于 Claude Code、Codex 和 Antigravity 的安全扫描 skill，发现 AI 编写代码中 21 种常见漏洞并说明修复方法。 | [SAFE](https://agentskillshub.top/skill/tanviet12/vbsec/) |
+| [AgriciDaniel/claude-cybersecurity](https://github.com/AgriciDaniel/claude-cybersecurity) | 311 | 面向 Claude Code 的 AI 网络安全代码审查 skill，含 8 个专用 agent，支持 OWASP 2025、CWE Top 25、MITRE… | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-cybersecurity/) |
 | [Addepar/RedFlag](https://github.com/Addepar/RedFlag) | 164 | RedFlag 使用 AI 识别高风险代码变更，可在批处理模式或 CI 流程中标记 PR 并添加审阅者。 | [SAFE](https://agentskillshub.top/skill/Addepar/RedFlag/) |
 | [EastSword/skill-dfyx_code_security_review](https://github.com/EastSword/skill-dfyx_code_security_review) | 148 | 东方隐侠团队的代码审计 skill | [SAFE](https://agentskillshub.top/skill/EastSword/skill-dfyx_code_security_review/) |
 | [DeepCodeAI/vscode-extension](https://github.com/DeepCodeAI/vscode-extension) | 131 | Visual Studio Code 的 DeepCode 扩展 | [SAFE](https://agentskillshub.top/skill/DeepCodeAI/vscode-extension/) |
@@ -303,14 +303,14 @@
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [Agent-Field/pr-af](https://github.com/Agent-Field/pr-af) | 674 | #1 open-source code reviewer on Code-Review-Bench | [SAFE](https://agentskillshub.top/skill/Agent-Field/pr-af/) |
-| [codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter) | 601 | 对抗式 AI 漏洞猎手，支持 Claude Code、Cursor、Codex CLI 等，自动发现并在安全分支修复安全漏洞、逻辑错误和运行时错误。 | [SAFE](https://agentskillshub.top/skill/codexstar69/bug-hunter/) |
+| [codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter) | 612 | 对抗式 AI 漏洞猎手，支持 Claude Code、Cursor、Codex CLI 等，自动发现并在安全分支修复安全漏洞、逻辑错误和运行时错误。 | [SAFE](https://agentskillshub.top/skill/codexstar69/bug-hunter/) |
 | [chorus-codes/chorus](https://github.com/chorus-codes/chorus) | 535 | 面向代码决策的多 LLM 同行评审。使用自己的 CLI，Chorus 发布前召集 2-4 个 LLM 评审。 | [SAFE](https://agentskillshub.top/skill/chorus-codes/chorus/) |
-| [spencermarx/open-code-review](https://github.com/spencermarx/open-code-review) | 396 | AI 驱动的多智能体代码审查，模拟可定制的工程师团队进行内置讨论式审查。 | [SAFE](https://agentskillshub.top/skill/spencermarx/open-code-review/) |
+| [spencermarx/open-code-review](https://github.com/spencermarx/open-code-review) | 398 | AI 驱动的多智能体代码审查，模拟可定制的工程师团队进行内置讨论式审查。 | [SAFE](https://agentskillshub.top/skill/spencermarx/open-code-review/) |
 | [adamjgmiller/adamsreview](https://github.com/adamjgmiller/adamsreview) | 244 | Claude Code 的多视角代码审查流程：深度审查、自动修复循环、交互式演练、外部发现注入。 | [SAFE](https://agentskillshub.top/skill/adamjgmiller/adamsreview/) |
 | [99xAgency/GodModeSkill](https://github.com/99xAgency/GodModeSkill) | 242 | Claude Code 多 LLM 交叉审查工作流。/work 编排规划、实现和修复，每个关卡由 3 个不同模型系列投票。 | [SAFE](https://agentskillshub.top/skill/99xAgency/GodModeSkill/) |
-| [amElnagdy/review-skills](https://github.com/amElnagdy/review-skills) | 189 | 双模型辩论审查 PR 和 MR，另有 babysitter 管理审查轮次。适用于任何 coding agent 的 skill。 | [SAFE](https://agentskillshub.top/skill/amElnagdy/review-skills/) |
-| [syabro/rejudge](https://github.com/syabro/rejudge) | 166 | 面向 AI 编程 agent 的独立多模型评测 | [SAFE](https://agentskillshub.top/skill/syabro/rejudge/) |
-| [VirtusLab/tulip](https://github.com/VirtusLab/tulip) | 152 | 使用 LLM 以易于理解的方式解释 GitHub PR。 | [SAFE](https://agentskillshub.top/skill/VirtusLab/tulip/) |
+| [amElnagdy/review-skills](https://github.com/amElnagdy/review-skills) | 193 | 双模型辩论审查 PR 和 MR，另有 babysitter 管理审查轮次。适用于任何 coding agent 的 skill。 | [SAFE](https://agentskillshub.top/skill/amElnagdy/review-skills/) |
+| [syabro/rejudge](https://github.com/syabro/rejudge) | 167 | 面向 AI 编程 agent 的独立多模型评测 | [SAFE](https://agentskillshub.top/skill/syabro/rejudge/) |
+| [VirtusLab/tulip](https://github.com/VirtusLab/tulip) | 153 | 使用 LLM 以易于理解的方式解释 GitHub PR。 | [SAFE](https://agentskillshub.top/skill/VirtusLab/tulip/) |
 | [Mte90/linus-torvalds-skill](https://github.com/Mte90/linus-torvalds-skill) | 127 | 从 kernel newsletter 约3.2万封邮件中提炼的 Code Reviewer skill/soul | [SAFE](https://agentskillshub.top/skill/Mte90/linus-torvalds-skill/) |
 | [umputun/revmux](https://github.com/umputun/revmux) | 122 | 多智能体代码审查，可监督、可审计 | [SAFE](https://agentskillshub.top/skill/umputun/revmux/) |
 | [huoji120/code_review_agent](https://github.com/huoji120/code_review_agent) | 117 | 代码审计 agent | [SAFE](https://agentskillshub.top/skill/huoji120/code_review_agent/) |
@@ -318,7 +318,7 @@
 | [dalemoncayo/fullcase-web](https://github.com/dalemoncayo/fullcase-web) | 93 | AI 代码审查实际集成示例，使用 Next.js 和 Firebase，展示结构化提示、可复用 review skill，以及 Claude Code 和 O… | [CAUTION](https://agentskillshub.top/skill/dalemoncayo/fullcase-web/) |
 | [ZJunCher/mr-agent](https://github.com/ZJunCher/mr-agent) | 92 | 用于 GitLab MR 代码审查、治理和 CI 自动修复的开源多 agent 平台。 | [SAFE](https://agentskillshub.top/skill/ZJunCher/mr-agent/) |
 | [csy-csy123/pr-review-agent-council](https://github.com/csy-csy123/pr-review-agent-council) | 90 | 基于 learn-claude-code 的 PR Review Agent：实现 Debate Council 多 Agent 审查、Tool Callin… | [SAFE](https://agentskillshub.top/skill/csy-csy123/pr-review-agent-council/) |
-| [kevinten-ai/ai-agent-agentscope-codereview](https://github.com/kevinten-ai/ai-agent-agentscope-codereview) | 77 | 基于 AgentScope Java SDK 的代码审查 Agent，涵盖 ReAct、工具系统和多 Agent 协作。 | [SAFE](https://agentskillshub.top/skill/kevinten-ai/ai-agent-agentscope-codereview/) |
+| [kevinten-ai/ai-agent-agentscope-codereview](https://github.com/kevinten-ai/ai-agent-agentscope-codereview) | 78 | 基于 AgentScope Java SDK 的代码审查 Agent，涵盖 ReAct、工具系统和多 Agent 协作。 | [SAFE](https://agentskillshub.top/skill/kevinten-ai/ai-agent-agentscope-codereview/) |
 | [addyosmani/adverse](https://github.com/addyosmani/adverse) | 72 | 适用于任意 coding agent 的多智能体对抗式代码审查 | [SAFE](https://agentskillshub.top/skill/addyosmani/adverse/) |
 | [MaxwellCCC/autonomous-qa-loop](https://github.com/MaxwellCCC/autonomous-qa-loop) | 65 | 用于发现 bug、避免偏见自检的便携式 fresh-agent QA 循环提示词/SKILL | [SAFE](https://agentskillshub.top/skill/MaxwellCCC/autonomous-qa-loop/) |
 | [AaronZ345/codebase-argus](https://github.com/AaronZ345/codebase-argus) | 60 | 多 agent 代码库审查，涵盖 PR、CI 和下游 fork 同步。 | [CAUTION](https://agentskillshub.top/skill/AaronZ345/codebase-argus/) |
@@ -336,7 +336,7 @@
 |---|---:|---|---|
 | [px0-ai/px0](https://github.com/px0-ai/px0) | 2.0k | px0 是审查 AI 生成代码的 IDE，将浏览器变为低延迟控制台，集成 Git、GitHub，支持大型代码库搜索，并可交接到本地 AI 编程工具。 | [SAFE](https://agentskillshub.top/skill/px0-ai/px0/) |
 | [kodustech/kodus-ai](https://github.com/kodustech/kodus-ai) | 1.7k | 开源、自托管的 AI 代码审查，支持自带 LLM。 | [SAFE](https://agentskillshub.top/skill/kodustech/kodus-ai/) |
-| [miracodeai/mira](https://github.com/miracodeai/mira) | 432 | 自托管 AI 代码审查工具，支持索引 PR 审查、代码讲解、漏洞扫描、依赖图、自定义规则和学习循环。 | [SAFE](https://agentskillshub.top/skill/miracodeai/mira/) |
+| [miracodeai/mira](https://github.com/miracodeai/mira) | 434 | 自托管 AI 代码审查工具，支持索引 PR 审查、代码讲解、漏洞扫描、依赖图、自定义规则和学习循环。 | [SAFE](https://agentskillshub.top/skill/miracodeai/mira/) |
 | [domvwt/chatgpt-code-review](https://github.com/domvwt/chatgpt-code-review) | 289 | ChatGPT Code Review：分析 GitHub 仓库代码并提供改进建议。 | [SAFE](https://agentskillshub.top/skill/domvwt/chatgpt-code-review/) |
 | [FelixNg1022/cf_ai_code_review](https://github.com/FelixNg1022/cf_ai_code_review) | 229 | 基于 Cloudflare Workers 的 AI 代码审查应用 | [SAFE](https://agentskillshub.top/skill/FelixNg1022/cf_ai_code_review/) |
 | [HexmosTech/LiveReview](https://github.com/HexmosTech/LiveReview) | 168 | 面向业务关键系统的影响范围感知 AI 代码审查 | [SAFE](https://agentskillshub.top/skill/HexmosTech/LiveReview/) |
@@ -358,4 +358,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-02。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-03。
