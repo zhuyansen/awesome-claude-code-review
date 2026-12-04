@@ -589,16 +589,6 @@
   "file": "verabravo__diffback.jpg",
   "still": "verabravo__diffback.jpg"
  },
- "w1ckedxt/cynical-sally": {
-  "repo": "w1ckedxt/cynical-sally",
-  "url": "https://raw.githubusercontent.com/w1ckedxt/cynical-sally/HEAD/assets/demo.gif",
-  "alt": "sally roast — a real review, live in the terminal",
-  "score": 4.5,
-  "type": "image/gif",
-  "bytes": 330979,
-  "file": "w1ckedxt__cynical-sally.gif",
-  "still": "w1ckedxt__cynical-sally.jpg"
- },
  "zanetworker/highstakes": {
   "repo": "zanetworker/highstakes",
   "url": "https://raw.githubusercontent.com/zanetworker/highstakes/HEAD/docs/images/treemap-view.png",

@@ -64,6 +64,5 @@ authors and stay under the license of the project they come from. To have one re
 | `umputun__revmux.jpg` | [umputun/revmux](https://github.com/umputun/revmux) | MIT | [source](https://raw.githubusercontent.com/umputun/revmux/HEAD/site/assets/screenshot-run.webp) |
 | `verabravo__diffback.jpg` | [verabravo/diffback](https://github.com/verabravo/diffback) | MIT | [source](https://raw.githubusercontent.com/verabravo/diffback/main/docs/screenshot-diff-view.png) |
 | `VirtusLab__tulip.jpg` | [VirtusLab/tulip](https://github.com/VirtusLab/tulip) | Apache-2.0 | [source](https://raw.githubusercontent.com/VirtusLab/tulip/HEAD/screens/code.png) |
-| `w1ckedxt__cynical-sally.gif` | [w1ckedxt/cynical-sally](https://github.com/w1ckedxt/cynical-sally) | MIT | [source](https://raw.githubusercontent.com/w1ckedxt/cynical-sally/HEAD/assets/demo.gif) |
 | `zanetworker__highstakes.jpg` | [zanetworker/highstakes](https://github.com/zanetworker/highstakes) | MIT | [source](https://raw.githubusercontent.com/zanetworker/highstakes/HEAD/docs/images/treemap-view.png) |
 | `ZephyrDeng__pi-review.jpg` | [ZephyrDeng/pi-review](https://github.com/ZephyrDeng/pi-review) | MIT | [source](https://raw.githubusercontent.com/ZephyrDeng/pi-review/HEAD/docs/assets/panel-live-pi.jpg) |
