@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "source": "https://agentskillshub.top/best/code-review/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "The-PR-Agent/pr-agent",
    "path": null,
-   "stars": 17089,
+   "stars": 17110,
    "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
    "kind": "pr_bot",
    "security_grade": "safe",
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "Nayjest/Gito",
    "path": null,
-   "stars": 489,
+   "stars": 490,
    "description": "An AI-powered GitHub code review tool that uses LLMs to detect high-confidence, high-impact issues—such as security vulnerabilities, bugs, and maintainability concerns.",
    "kind": "pr_bot",
    "security_grade": "safe",
@@ -423,7 +423,7 @@
   {
    "repo_full_name": "openai/codex-plugin-cc",
    "path": null,
-   "stars": 35968,
+   "stars": 35999,
    "description": "Use Codex from Claude Code to review code or delegate tasks.",
    "kind": "skill",
    "security_grade": "safe",
@@ -433,7 +433,7 @@
   {
    "repo_full_name": "awesome-skills/code-review-skill",
    "path": null,
-   "stars": 2429,
+   "stars": 2433,
    "description": "A comprehensive code review skill for Claude Code, covering React 19, Vue 3, Rust, TypeScript, TanStack Query v5, and more.",
    "kind": "skill",
    "security_grade": "safe",
@@ -443,7 +443,7 @@
   {
    "repo_full_name": "hyhmrright/brooks-lint",
    "path": null,
-   "stars": 1621,
+   "stars": 1622,
    "description": "Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and optional Lean 4 proofs and counterexamples for supported contracts.",
    "kind": "skill",
    "security_grade": "safe",
@@ -453,7 +453,7 @@
   {
    "repo_full_name": "amElnagdy/guard-skills",
    "path": null,
-   "stars": 1345,
+   "stars": 1346,
    "description": "Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs",
    "kind": "skill",
    "security_grade": "safe",
@@ -561,16 +561,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "aidankinzett/claude-git-pr-skill",
-   "path": null,
-   "stars": 55,
-   "description": "Professional GitHub PR review skill for Claude Code with pending reviews, code suggestions, and user approval workflow",
-   "kind": "skill",
-   "security_grade": "safe",
-   "language": null,
-   "license": null
-  },
-  {
    "repo_full_name": "mberneti/clab",
    "path": null,
    "stars": 55,
@@ -578,6 +568,16 @@
    "kind": "skill",
    "security_grade": "safe",
    "language": "Go",
+   "license": null
+  },
+  {
+   "repo_full_name": "aidankinzett/claude-git-pr-skill",
+   "path": null,
+   "stars": 54,
+   "description": "Professional GitHub PR review skill for Claude Code with pending reviews, code suggestions, and user approval workflow",
+   "kind": "skill",
+   "security_grade": "safe",
+   "language": null,
    "license": null
   },
   {
@@ -703,7 +703,7 @@
   {
    "repo_full_name": "alibaba/open-code-review",
    "path": null,
-   "stars": 59521,
+   "stars": 59572,
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "kind": "cli",
    "security_grade": "safe",
@@ -713,7 +713,7 @@
   {
    "repo_full_name": "tirth8205/code-review-graph",
    "path": null,
-   "stars": 33184,
+   "stars": 33193,
    "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
    "kind": "cli",
    "security_grade": "safe",
@@ -723,7 +723,7 @@
   {
    "repo_full_name": "kenn-io/roborev",
    "path": null,
-   "stars": 1862,
+   "stars": 1868,
    "description": "Continuous background code review database for agents, work faster and smarter with accountability for every line of generated code.",
    "kind": "cli",
    "security_grade": "safe",
@@ -753,7 +753,7 @@
   {
    "repo_full_name": "Gentleman-Programming/gentleman-guardian-angel",
    "path": null,
-   "stars": 1386,
+   "stars": 1389,
    "description": "😇 Gentleman Guardian Angel (gga) - Provider-agnostic code review using AI. Use Claude, Gemini, Codex, Ollama to enforce your coding standards.",
    "kind": "cli",
    "security_grade": "safe",
@@ -763,7 +763,7 @@
   {
    "repo_full_name": "persiyanov/herdr-reviewr",
    "path": null,
-   "stars": 1059,
+   "stars": 1062,
    "description": "Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.",
    "kind": "cli",
    "security_grade": "safe",
@@ -873,7 +873,7 @@
   {
    "repo_full_name": "Ataraxy-Labs/inspect",
    "path": null,
-   "stars": 232,
+   "stars": 233,
    "description": "Entity-level code review. Triages pull requests by structural risk using cross-file dependency graphs and LLMs that read for meaning.",
    "kind": "cli",
    "security_grade": "safe",
@@ -883,7 +883,7 @@
   {
    "repo_full_name": "wong2/diffx",
    "path": null,
-   "stars": 224,
+   "stars": 225,
    "description": "A local code review tool designed for the coding agent workflow",
    "kind": "cli",
    "security_grade": "safe",
@@ -1051,6 +1051,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "matheusfillipe/diffler",
+   "path": null,
+   "stars": 59,
+   "description": "Terminal code review with vi-like bindings. Live diffs, comments the agent answers, PR review, MCP built in.",
+   "kind": "cli",
+   "security_grade": "safe",
+   "language": "Rust",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "DiffoHQ/diffo",
    "path": null,
    "stars": 57,
@@ -1058,16 +1068,6 @@
    "kind": "cli",
    "security_grade": "safe",
    "language": "TypeScript",
-   "license": "Apache-2.0"
-  },
-  {
-   "repo_full_name": "matheusfillipe/diffler",
-   "path": null,
-   "stars": 57,
-   "description": "Terminal code review with vi-like bindings. Live diffs, comments the agent answers, PR review, MCP built in.",
-   "kind": "cli",
-   "security_grade": "safe",
-   "language": "Rust",
    "license": "Apache-2.0"
   },
   {
@@ -1223,7 +1223,7 @@
   {
    "repo_full_name": "CommitBrief/commitbrief",
    "path": null,
-   "stars": 13,
+   "stars": 14,
    "description": "Local LLM code review CLI for git diffs — review staged/unstaged changes, any git diff range, or a GitHub PR, right in your terminal.",
    "kind": "cli",
    "security_grade": "safe",
@@ -1353,7 +1353,7 @@
   {
    "repo_full_name": "lintsinghua/DeepAudit",
    "path": null,
-   "stars": 7442,
+   "stars": 7449,
    "description": "DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。小白一键部署运行，自主协作审计 + 自动化沙箱 PoC 验证。支持 Ollama 私有部署 ，一键生成报告。支持中转站。​让安全不再昂贵，让审计不再复杂。Your AI hacker squad, putting vulnerability hunting within everyone's reach. One-click deployment for beginners, autonomous multi-agent auditing, and automated sandbox PoC verification. ",
    "kind": "security",
    "security_grade": "safe",
@@ -1363,7 +1363,7 @@
   {
    "repo_full_name": "anthropics/claude-code-security-review",
    "path": null,
-   "stars": 7378,
+   "stars": 7389,
    "description": "An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.",
    "kind": "security",
    "security_grade": "safe",
@@ -1373,7 +1373,7 @@
   {
    "repo_full_name": "google/mantis",
    "path": null,
-   "stars": 3001,
+   "stars": 3005,
    "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
    "kind": "security",
    "security_grade": "safe",
@@ -1383,7 +1383,7 @@
   {
    "repo_full_name": "arm/metis",
    "path": null,
-   "stars": 909,
+   "stars": 912,
    "description": "Metis is an open-source, AI-driven tool for deep security code review",
    "kind": "security",
    "security_grade": "safe",
@@ -1513,7 +1513,7 @@
   {
    "repo_full_name": "Agent-Field/pr-af",
    "path": null,
-   "stars": 682,
+   "stars": 683,
    "description": "#1 open-source code reviewer on Code-Review-Bench",
    "kind": "multi",
    "security_grade": "safe",
@@ -1573,7 +1573,7 @@
   {
    "repo_full_name": "amElnagdy/review-skills",
    "path": null,
-   "stars": 209,
+   "stars": 210,
    "description": "Two-model debate review of PRs and MRs, plus a babysitter that works the review rounds. Skills for any coding agent.",
    "kind": "multi",
    "security_grade": "safe",
@@ -1753,7 +1753,7 @@
   {
    "repo_full_name": "px0-ai/px0",
    "path": null,
-   "stars": 2029,
+   "stars": 2034,
    "description": "px0 is a review workbench and speed-first IDE built for AI-generated code. It turns your browser into a zero-latency console with native Git and GitHub integrations, instant search across massive codebases, in-place quick fixes, and seamless handoff to local AI coding harnesses.",
    "kind": "platform",
    "security_grade": "safe",
@@ -1763,7 +1763,7 @@
   {
    "repo_full_name": "kodustech/kodus-ai",
    "path": null,
-   "stars": 1731,
+   "stars": 1735,
    "description": "Open source, self-hosted AI code review. Bring your own LLM.",
    "kind": "platform",
    "security_grade": "safe",
@@ -1793,7 +1793,7 @@
   {
    "repo_full_name": "FelixNg1022/cf_ai_code_review",
    "path": null,
-   "stars": 243,
+   "stars": 245,
    "description": "AI-powered code review application built on Cloudflare Workers",
    "kind": "platform",
    "security_grade": "safe",
@@ -1813,7 +1813,7 @@
   {
    "repo_full_name": "seoes/proval",
    "path": null,
-   "stars": 144,
+   "stars": 145,
    "description": "Self-Hosted LLM Code Review Agent for GitLab, Forgejo and GitHub. Local LLM support",
    "kind": "platform",
    "security_grade": "safe",
@@ -1833,7 +1833,7 @@
   {
    "repo_full_name": "imDarshanGK/AI-dev-assistant",
    "path": null,
-   "stars": 84,
+   "stars": 86,
    "description": "AI-powered code analysis tool with bug detection, code explanations, and AI-powered suggestions.",
    "kind": "platform",
    "security_grade": "safe",
