@@ -189,16 +189,6 @@
   "file": "alibaba__open-code-review.jpg",
   "still": "alibaba__open-code-review.jpg"
  },
- "alxnddr/reviewer": {
-  "repo": "alxnddr/reviewer",
-  "url": "https://raw.githubusercontent.com/alxnddr/reviewer/HEAD/assets/screenshot.png",
-  "alt": "Reviewer showing a diff grouped into ordered layers with anchored review comment",
-  "score": -2.5,
-  "type": "image/png",
-  "bytes": 1148075,
-  "file": "alxnddr__reviewer.jpg",
-  "still": "alxnddr__reviewer.jpg"
- },
  "amix/dunk": {
   "repo": "amix/dunk",
   "url": "https://github.com/user-attachments/assets/f28fe57a-e833-49ea-846a-91310e403e77",

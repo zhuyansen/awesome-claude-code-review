@@ -10,7 +10,6 @@ authors and stay under the license of the project they come from. To have one re
 | `Addepar__RedFlag.gif` | [Addepar/RedFlag](https://github.com/Addepar/RedFlag) | MIT | [source](https://raw.githubusercontent.com/Addepar/RedFlag/main/docs/images/Report-Animated.gif) |
 | `agentgg-dev__agentgg.jpg` | [agentgg-dev/agentgg](https://github.com/agentgg-dev/agentgg) | Apache-2.0 | [source](https://raw.githubusercontent.com/agentgg-dev/agentgg/main/static/agentgg-view.png) |
 | `alibaba__open-code-review.jpg` | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Apache-2.0 | [source](https://raw.githubusercontent.com/alibaba/open-code-review/HEAD/imgs/highlights-en.png) |
-| `alxnddr__reviewer.jpg` | [alxnddr/reviewer](https://github.com/alxnddr/reviewer) | MIT | [source](https://raw.githubusercontent.com/alxnddr/reviewer/HEAD/assets/screenshot.png) |
 | `amix__dunk.jpg` | [amix/dunk](https://github.com/amix/dunk) | MIT | [source](https://github.com/user-attachments/assets/f28fe57a-e833-49ea-846a-91310e403e77) |
 | `Aurite-ai__agent-verifier.gif` | [Aurite-ai/agent-verifier](https://github.com/Aurite-ai/agent-verifier) | MIT | [source](https://raw.githubusercontent.com/Aurite-ai/agent-verifier/HEAD/assets/agent_verifier.gif) |
 | `buxuku__ai-code-reviewer.jpg` | [buxuku/ai-code-reviewer](https://github.com/buxuku/ai-code-reviewer) | MIT | [source](https://raw.githubusercontent.com/buxuku/ai-code-reviewer/HEAD/preview.png) |
