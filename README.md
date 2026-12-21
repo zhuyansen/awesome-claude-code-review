@@ -325,6 +325,7 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 | [leocder07/spectra](https://github.com/leocder07/spectra) | 19 | 8 AI agents grade your entire repository across 6 dimensions — signed, verifiable A+ to F audit reports in minutes | [SAFE](https://agentskillshub.top/skill/leocder07/spectra/) |
 | [ZephyrDeng/pi-review](https://github.com/ZephyrDeng/pi-review) | 16 | Isolated AI-powered code and plan reviews from the command line | [SAFE](https://agentskillshub.top/skill/ZephyrDeng/pi-review/) |
 | [FreHu/claude-maintainability-review](https://github.com/FreHu/claude-maintainability-review) | 11 | Claude Code workflow to grade your project's maintainability by Human and LLM | [SAFE](https://agentskillshub.top/skill/FreHu/claude-maintainability-review/) |
+| [ReMynd](https://remyndai.com) | - | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent on the free plan. | - |
 
 <a id="type-platform"></a>
 ## 🏗 Code review platforms
