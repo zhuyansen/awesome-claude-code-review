@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Open-source **AI code review skills and tools** for Claude Code, Codex and other agents: review skills, local and CLI reviewers, PR review bots and CI actions, multi-agent review, security review, self-hosted platforms. 180 repos, each one read and security-graded by [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top).
+Open-source **AI code review skills and tools** for Claude Code, Codex and other agents: review skills, local and CLI reviewers, PR review bots and CI actions, multi-agent review, security review, self-hosted platforms. 179 repos, each one read and security-graded by [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top).
 
 Live page with filters: **[https://agentskillshub.top/best/code-review/](https://agentskillshub.top/best/code-review/)** · refreshed every 8 hours
 
@@ -28,7 +28,7 @@ Whichever you pick, the hardest defect was not in the code: four of 13 reviewers
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><b>🔁 PR review bots & CI</b><br><sub>38 repos</sub><br><br><a href="https://github.com/truongnh1992/gemini-ai-code-reviewer"><img src="assets/previews/truongnh1992__gemini-ai-code-reviewer.jpg" width="260" alt="truongnh1992/gemini-ai-code-reviewer"></a><br><sub>Bots and CI actions that comment on every pull request.</sub><br><a href="#type-pr_bot"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🔁 PR review bots & CI</b><br><sub>37 repos</sub><br><br><a href="https://github.com/truongnh1992/gemini-ai-code-reviewer"><img src="assets/previews/truongnh1992__gemini-ai-code-reviewer.jpg" width="260" alt="truongnh1992/gemini-ai-code-reviewer"></a><br><sub>Bots and CI actions that comment on every pull request.</sub><br><a href="#type-pr_bot"><b>View the list →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🧩 Code review skills</b><br><sub>28 repos</sub><br><br><a href="https://github.com/Continuum-AI-Corp/Orca-Code-Review"><img src="assets/previews/Continuum-AI-Corp__Orca-Code-Review.gif" width="260" alt="Continuum-AI-Corp/Orca-Code-Review"></a><br><sub>Skills and plugins that have Claude Code or Codex review a diff.</sub><br><a href="#type-skill"><b>View the list →</b></a></td>
 <td align="center" valign="top" width="33%"><b>⌨️ Local & CLI review</b><br><sub>65 repos</sub><br><br><a href="https://github.com/persiyanov/herdr-reviewr"><img src="assets/previews/persiyanov__herdr-reviewr.gif" width="260" alt="persiyanov/herdr-reviewr"></a><br><sub>Reviewers you run locally on a branch or a diff.</sub><br><a href="#type-cli"><b>View the list →</b></a></td>
 </tr>
@@ -42,7 +42,7 @@ Whichever you pick, the hardest defect was not in the code: four of 13 reviewers
 ## Contents
 
 - [🧪 Tested end to end](#tested)
-- [🔁 PR review bots & CI](#type-pr_bot) (38)
+- [🔁 PR review bots & CI](#type-pr_bot) (37)
 - [🧩 Code review skills](#type-skill) (28)
 - [⌨️ Local & CLI review](#type-cli) (65)
 - [🛡 Security review](#type-security) (16)
@@ -112,7 +112,7 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 | [spherical-up/Easy-AI-CodeReview](https://github.com/spherical-up/Easy-AI-CodeReview) | 246 | 这是一个专为开发者打造的高效 Code Review 工具，旨在提升代码审查质量、降低沟通成本，并加速团队协作流程。通过智能比对、注释建议、变更摘要、代码质量提示等功能，帮助开发者更快地理解提交内容、发现潜在问题，让每一次 Review 更加清晰、高效、有价值。 | [SAFE](https://agentskillshub.top/skill/spherical-up/Easy-AI-CodeReview/) |
 | [flows-network/github-pr-summary](https://github.com/flows-network/github-pr-summary) | 229 | Use LLM to summarize & review GitHub Pull Requests | [SAFE](https://agentskillshub.top/skill/flows-network/github-pr-summary/) |
 | [presubmit/ai-reviewer](https://github.com/presubmit/ai-reviewer) | 187 | Context-aware AI reviewer for Pull Requests. Instant summary, line-by-line comments, title generation and more | [SAFE](https://agentskillshub.top/skill/presubmit/ai-reviewer/) |
-| [feiskyer/ChatGPT-Reviewer](https://github.com/feiskyer/ChatGPT-Reviewer) | 126 | Automated pull requests reviewing and issues triaging with ChatGPT. | [SAFE](https://agentskillshub.top/skill/feiskyer/ChatGPT-Reviewer/) |
+| [feiskyer/ChatGPT-Reviewer](https://github.com/feiskyer/ChatGPT-Reviewer) | 127 | Automated pull requests reviewing and issues triaging with ChatGPT. | [SAFE](https://agentskillshub.top/skill/feiskyer/ChatGPT-Reviewer/) |
 | [mr-karan/hodor](https://github.com/mr-karan/hodor) | 123 | Agentic code reviewer for GitHub PRs and GitLab MRs. Multi-step reasoning with autonomous tool orchestration — catches bugs requiring analysis across… | [SAFE](https://agentskillshub.top/skill/mr-karan/hodor/) |
 | [octopusreview/octopus](https://github.com/octopusreview/octopus) | 119 | AI-powered PR review tool — multi-armed code analysis, no bug escapes 🐙 | [SAFE](https://agentskillshub.top/skill/octopusreview/octopus/) |
 | [qiniu/reviewbot](https://github.com/qiniu/reviewbot) | 107 | Empower Your Code Quality with Self-Hosted Automated Analysis and Review | [SAFE](https://agentskillshub.top/skill/qiniu/reviewbot/) |
@@ -133,7 +133,6 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 | [Aestheticsuraj234/chai-ai-code-reviewer](https://github.com/Aestheticsuraj234/chai-ai-code-reviewer) | 61 |  | [SAFE](https://agentskillshub.top/skill/Aestheticsuraj234/chai-ai-code-reviewer/) |
 | [Factory-AI/droid-code-review](https://github.com/Factory-AI/droid-code-review) | 56 | Droid code review | [SAFE](https://agentskillshub.top/skill/Factory-AI/droid-code-review/) |
 | [ellenhp/auditlm](https://github.com/ellenhp/auditlm) | 55 | Self-hostable AI code review for your Forgejo | [SAFE](https://agentskillshub.top/skill/ellenhp/auditlm/) |
-| [electricsheephq/evaos-code-review-bot-neondiff](https://github.com/electricsheephq/evaos-code-review-bot-neondiff) | 46 | Stop giving away your code. NeonDIFF is your local-first AI PR reviewer for teams that want professional quality code reviews and issue enrichment wi… | [SAFE](https://agentskillshub.top/skill/electricsheephq/evaos-code-review-bot-neondiff/) |
 | [selimozten/elek](https://github.com/selimozten/elek) | 19 | Review-only AI code review for GitHub pull requests. Cross-check PRs with model-agnostic reviewers that can comment inline but cannot approve, merge,… | [SAFE](https://agentskillshub.top/skill/selimozten/elek/) |
 | [diffpal/diffpal](https://github.com/diffpal/diffpal) | 12 | Open-source, provider-agnostic AI review for pull requests. | [SAFE](https://agentskillshub.top/skill/diffpal/diffpal/) |
 
@@ -192,25 +191,25 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60.7k | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-le… | [SAFE](https://agentskillshub.top/skill/alibaba/open-code-review/) |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 61.1k | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-le… | [SAFE](https://agentskillshub.top/skill/alibaba/open-code-review/) |
 | [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | 33.3k | Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchma… | [SAFE](https://agentskillshub.top/skill/tirth8205/code-review-graph/) |
 | [kenn-io/roborev](https://github.com/kenn-io/roborev) | 1.9k | Continuous background code review database for agents, work faster and smarter with accountability for every line of generated code. | [SAFE](https://agentskillshub.top/skill/kenn-io/roborev/) |
 | [sashiko-dev/sashiko](https://github.com/sashiko-dev/sashiko) | 1.6k | Agentic code review for the Linux kernel and other critical open-source systems software | [SAFE](https://agentskillshub.top/skill/sashiko-dev/sashiko/) |
 | [HexmosTech/git-lrc](https://github.com/HexmosTech/git-lrc) | 1.5k | Free, Micro AI Code Reviews That Run on Git Commit | [SAFE](https://agentskillshub.top/skill/HexmosTech/git-lrc/) |
 | [Gentleman-Programming/gentleman-guardian-angel](https://github.com/Gentleman-Programming/gentleman-guardian-angel) | 1.4k | 😇 Gentleman Guardian Angel (gga) - Provider-agnostic code review using AI. Use Claude, Gemini, Codex, Ollama to enforce your coding standards. | [SAFE](https://agentskillshub.top/skill/Gentleman-Programming/gentleman-guardian-angel/) |
 | [persiyanov/herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) | 1.1k | Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin. | [SAFE](https://agentskillshub.top/skill/persiyanov/herdr-reviewr/) |
-| [nilbuild/diffity](https://github.com/nilbuild/diffity) | 944 | Mac app to review the code written by you or your agent with Claude in the loop. | [SAFE](https://agentskillshub.top/skill/nilbuild/diffity/) |
-| [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) | 711 | A staged code-review workflow and local dashboard built with TypeSafe Jev. | [SAFE](https://agentskillshub.top/skill/devagrawal09/jev-review/) |
+| [nilbuild/diffity](https://github.com/nilbuild/diffity) | 946 | Mac app to review the code written by you or your agent with Claude in the loop. | [SAFE](https://agentskillshub.top/skill/nilbuild/diffity/) |
+| [devagrawal09/jev-review](https://github.com/devagrawal09/jev-review) | 712 | A staged code-review workflow and local dashboard built with TypeSafe Jev. | [SAFE](https://agentskillshub.top/skill/devagrawal09/jev-review/) |
 | [taovc/pr-cockpit](https://github.com/taovc/pr-cockpit) | 485 | Local AI PR workbench — Claude/Codex review in isolated git worktrees, human-gated GitHub comments | [SAFE](https://agentskillshub.top/skill/taovc/pr-cockpit/) |
 | [imbue-ai/vet](https://github.com/imbue-ai/vet) | 473 | Find issues worth your attention. | [SAFE](https://agentskillshub.top/skill/imbue-ai/vet/) |
 | [getsentry/warden](https://github.com/getsentry/warden) | 430 | Your code is under new management. Agents that review your code. | [SAFE](https://agentskillshub.top/skill/getsentry/warden/) |
-| [lakeday-org/perch](https://github.com/lakeday-org/perch) | 307 | Semantic code and security scanner | [SAFE](https://agentskillshub.top/skill/lakeday-org/perch/) |
-| [openqa-cn/codexqa](https://github.com/openqa-cn/codexqa) | 307 | codexqa: 11 local-first Agent Skills for Cursor, Claude Code, Codex & OpenClaw — change impact analysis, AI code review, defect scan, testcase genera… | [SAFE](https://agentskillshub.top/skill/openqa-cn/codexqa/) |
+| [lakeday-org/perch](https://github.com/lakeday-org/perch) | 308 | Semantic code and security scanner | [SAFE](https://agentskillshub.top/skill/lakeday-org/perch/) |
+| [openqa-cn/codexqa](https://github.com/openqa-cn/codexqa) | 308 | codexqa: 11 local-first Agent Skills for Cursor, Claude Code, Codex & OpenClaw — change impact analysis, AI code review, defect scan, testcase genera… | [SAFE](https://agentskillshub.top/skill/openqa-cn/codexqa/) |
 | [TheMorpheus407/RepoLens](https://github.com/TheMorpheus407/RepoLens) | 305 | Multi-lens code audit tool — 280 expert AI agents for code review, security testing, and infrastructure auditing | [SAFE](https://agentskillshub.top/skill/TheMorpheus407/RepoLens/) |
-| [ReviewStage/stage-cli](https://github.com/ReviewStage/stage-cli) | 281 | A viewer for reviewing local code changes in small individual chapters. Works with any AI agent. | [SAFE](https://agentskillshub.top/skill/ReviewStage/stage-cli/) |
-| [NiazMorshed2007/jev-review](https://github.com/NiazMorshed2007/jev-review) | 263 | Local-first MCP plugin for continuous software-quality review by AI coding agents, powered by Jev. | [SAFE](https://agentskillshub.top/skill/NiazMorshed2007/jev-review/) |
-| [Ataraxy-Labs/inspect](https://github.com/Ataraxy-Labs/inspect) | 237 | Entity-level code review. Triages pull requests by structural risk using cross-file dependency graphs and LLMs that read for meaning. | [SAFE](https://agentskillshub.top/skill/Ataraxy-Labs/inspect/) |
-| [wong2/diffx](https://github.com/wong2/diffx) | 225 | A local code review tool designed for the coding agent workflow | [SAFE](https://agentskillshub.top/skill/wong2/diffx/) |
+| [ReviewStage/stage-cli](https://github.com/ReviewStage/stage-cli) | 282 | A viewer for reviewing local code changes in small individual chapters. Works with any AI agent. | [SAFE](https://agentskillshub.top/skill/ReviewStage/stage-cli/) |
+| [NiazMorshed2007/jev-review](https://github.com/NiazMorshed2007/jev-review) | 265 | Local-first MCP plugin for continuous software-quality review by AI coding agents, powered by Jev. | [SAFE](https://agentskillshub.top/skill/NiazMorshed2007/jev-review/) |
+| [Ataraxy-Labs/inspect](https://github.com/Ataraxy-Labs/inspect) | 238 | Entity-level code review. Triages pull requests by structural risk using cross-file dependency graphs and LLMs that read for meaning. | [SAFE](https://agentskillshub.top/skill/Ataraxy-Labs/inspect/) |
+| [wong2/diffx](https://github.com/wong2/diffx) | 226 | A local code review tool designed for the coding agent workflow | [SAFE](https://agentskillshub.top/skill/wong2/diffx/) |
 | [tshemsedinov/reslop](https://github.com/tshemsedinov/reslop) | 201 | 👁️ Review AI generated code and plan changes | [SAFE](https://agentskillshub.top/skill/tshemsedinov/reslop/) |
 | [puemos/lareview](https://github.com/puemos/lareview) | 186 | The code review workbench. | [SAFE](https://agentskillshub.top/skill/puemos/lareview/) |
 | [egma-ai/jev-code-reviewer](https://github.com/egma-ai/jev-code-reviewer) | 152 | Review behavior, not just diffs. Jev prioritizes human attention; OpenAI explains the changes. Local CLI + agent skill + GitHub extension. | [SAFE](https://agentskillshub.top/skill/egma-ai/jev-code-reviewer/) |
@@ -221,9 +220,9 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 | [Ali-Marandi/AI-Code-Reviewer](https://github.com/Ali-Marandi/AI-Code-Reviewer) | 109 | AI-Powered Code Review and Quality Analysis Tool | [SAFE](https://agentskillshub.top/skill/Ali-Marandi/AI-Code-Reviewer/) |
 | [hyperb1iss/lucidity-mcp](https://github.com/hyperb1iss/lucidity-mcp) | 90 | AI-powered code quality analysis using MCP to help AI assistants review code more effectively. Analyze git changes for complexity, security issues, a… | [SAFE](https://agentskillshub.top/skill/hyperb1iss/lucidity-mcp/) |
 | [mikker/semantic-review](https://github.com/mikker/semantic-review) | 84 | Semantic diff review for coding agents | [SAFE](https://agentskillshub.top/skill/mikker/semantic-review/) |
+| [n24q02m/crg](https://github.com/n24q02m/crg) | 79 | Knowledge graph for token-efficient code reviews -- semantic search and call-graph resolution across your codebase. | [SAFE](https://agentskillshub.top/skill/n24q02m/crg/) |
 | [in-the-loop-labs/pair-review](https://github.com/in-the-loop-labs/pair-review) | 78 | AI assisted code review with a human in the loop | [SAFE](https://agentskillshub.top/skill/in-the-loop-labs/pair-review/) |
 | [katarmal-ram/codemoot](https://github.com/katarmal-ram/codemoot) | 78 | Multi-model collaborative development platform — Claude + GPT debate, review, and build together | [SAFE](https://agentskillshub.top/skill/katarmal-ram/codemoot/) |
-| [n24q02m/crg](https://github.com/n24q02m/crg) | 78 | Knowledge graph for token-efficient code reviews -- semantic search and call-graph resolution across your codebase. | [SAFE](https://agentskillshub.top/skill/n24q02m/crg/) |
 | [kunkka19xx/lgtm](https://github.com/kunkka19xx/lgtm) | 76 | Read what your agent wrote before you say LGTM. A fast TUI in Zig for reviewing code with vim motions. | [CAUTION](https://agentskillshub.top/skill/kunkka19xx/lgtm/) |
 | [simion/reviewd](https://github.com/simion/reviewd) | 75 | Local AI pull request reviewer — review GitHub and BitBucket PRs right from your terminal, powered by the Claude Code, Gemini, and Codex CLIs. | [SAFE](https://agentskillshub.top/skill/simion/reviewd/) |
 | [snakyvine/codex-maintainer](https://github.com/snakyvine/codex-maintainer) | 70 | Evidence-grounded issue triage, pull request review, and release notes for GitHub maintainers. CLI + GitHub Action. | [SAFE](https://agentskillshub.top/skill/snakyvine/codex-maintainer/) |
@@ -242,7 +241,7 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 | [amix/dunk](https://github.com/amix/dunk) | 32 | Review diffs in a terminal UI, leave inline comments, and let coding agents fix them | [SAFE](https://agentskillshub.top/skill/amix/dunk/) |
 | [logi-cmd/agent-guardrails](https://github.com/logi-cmd/agent-guardrails) | 28 | Checks AI-generated code changes before merge: scope, validation, risk, review evidence, and optional Verity receipts. | [SAFE](https://agentskillshub.top/skill/logi-cmd/agent-guardrails/) |
 | [ispuppy/ai-pre-commit-reviewer](https://github.com/ispuppy/ai-pre-commit-reviewer) | 25 | AI-powered git pre-commit hook for automated code review with customizable rules. | [SAFE](https://agentskillshub.top/skill/ispuppy/ai-pre-commit-reviewer/) |
-| [ahoybuoy/buoy](https://github.com/ahoybuoy/buoy) | 21 | Design system guardian for code. Anchors to design system, catches drift in React/Vue/Tailwind, reviews PRs automatically. Free for open source. | [SAFE](https://agentskillshub.top/skill/ahoybuoy/buoy/) |
+| [ahoybuoy/buoy](https://github.com/ahoybuoy/buoy) | 22 | Design system guardian for code. Anchors to design system, catches drift in React/Vue/Tailwind, reviews PRs automatically. Free for open source. | [SAFE](https://agentskillshub.top/skill/ahoybuoy/buoy/) |
 | [itsmesherry/claude-audit](https://github.com/itsmesherry/claude-audit) | 17 | Command-line code auditor: fast static checks, plus an optional audit where Claude investigates the code with read-only tools. | [CAUTION](https://agentskillshub.top/skill/itsmesherry/claude-audit/) |
 | [CommitBrief/commitbrief](https://github.com/CommitBrief/commitbrief) | 14 | Local LLM code review CLI for git diffs — review staged/unstaged changes, any git diff range, or a GitHub PR, right in your terminal. | [SAFE](https://agentskillshub.top/skill/CommitBrief/commitbrief/) |
 | [alxnddr/reviewer](https://github.com/alxnddr/reviewer) | 12 | UI for agent-generated code reviews | [SAFE](https://agentskillshub.top/skill/alxnddr/reviewer/) |
@@ -274,9 +273,9 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 | [lintsinghua/DeepAudit](https://github.com/lintsinghua/DeepAudit) | 7.5k | DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。小白一键部署运行，自主协作审计 + 自动化沙箱 PoC 验证。支持 Ollama 私有部署 ，一键生成报告。支持中转站。​让安全不再昂贵，让审计不再复杂。Your AI hacker squad, putting vulnerab… | [SAFE](https://agentskillshub.top/skill/lintsinghua/DeepAudit/) |
 | [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | 7.5k | An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities. | [SAFE](https://agentskillshub.top/skill/anthropics/claude-code-security-review/) |
 | [google/mantis](https://github.com/google/mantis) | 3.0k | A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities. | [SAFE](https://agentskillshub.top/skill/google/mantis/) |
-| [arm/metis](https://github.com/arm/metis) | 917 | Metis is an open-source, AI-driven tool for deep security code review | [SAFE](https://agentskillshub.top/skill/arm/metis/) |
+| [arm/metis](https://github.com/arm/metis) | 919 | Metis is an open-source, AI-driven tool for deep security code review | [SAFE](https://agentskillshub.top/skill/arm/metis/) |
 | [agentgg-dev/agentgg](https://github.com/agentgg-dev/agentgg) | 493 | Open source agentic SAST. The engine behind hundreds of disclosed zero-days. 100+ AI security agents, any repo or PR diff, bring your own model. | [SAFE](https://agentskillshub.top/skill/agentgg-dev/agentgg/) |
-| [tanviet12/vbsec](https://github.com/tanviet12/vbsec) | 385 | Security scanning skill for Claude Code, Codex and Antigravity. Finds the 21 most common vulnerabilities in AI-written code and shows how to fix each… | [SAFE](https://agentskillshub.top/skill/tanviet12/vbsec/) |
+| [tanviet12/vbsec](https://github.com/tanviet12/vbsec) | 386 | Security scanning skill for Claude Code, Codex and Antigravity. Finds the 21 most common vulnerabilities in AI-written code and shows how to fix each… | [SAFE](https://agentskillshub.top/skill/tanviet12/vbsec/) |
 | [AgriciDaniel/claude-cybersecurity](https://github.com/AgriciDaniel/claude-cybersecurity) | 336 | PYA (Protect Your Ass): security audit plugin for Claude Code. 9 specialist agents, a dated threat feed, verified findings, offline by default. | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-cybersecurity/) |
 | [Addepar/RedFlag](https://github.com/Addepar/RedFlag) | 165 | RedFlag uses AI to identify high-risk code changes. Run it in batch mode for release candidate testing or in CI pipelines to flag PRs and add reviewe… | [SAFE](https://agentskillshub.top/skill/Addepar/RedFlag/) |
 | [EastSword/skill-dfyx_code_security_review](https://github.com/EastSword/skill-dfyx_code_security_review) | 149 | 东方隐侠团队出品，代码审计skill | [SAFE](https://agentskillshub.top/skill/EastSword/skill-dfyx_code_security_review/) |
@@ -302,7 +301,7 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
 | [Agent-Field/pr-af](https://github.com/Agent-Field/pr-af) | 687 | #1 open-source code reviewer on Code-Review-Bench | [SAFE](https://agentskillshub.top/skill/Agent-Field/pr-af/) |
-| [codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter) | 638 | Adversarial AI bug hunter with auto-fix skill for Claude Code, Cursor, Codex CLI, GitHub Copilot CLI, Kiro CLI, Opencode, Pi Coding Agent, and more.… | [SAFE](https://agentskillshub.top/skill/codexstar69/bug-hunter/) |
+| [codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter) | 639 | Adversarial AI bug hunter with auto-fix skill for Claude Code, Cursor, Codex CLI, GitHub Copilot CLI, Kiro CLI, Opencode, Pi Coding Agent, and more.… | [SAFE](https://agentskillshub.top/skill/codexstar69/bug-hunter/) |
 | [chorus-codes/chorus](https://github.com/chorus-codes/chorus) | 536 | Multi-LLM peer review for code decisions. Bring your own CLI; Chorus convenes 2-4 other LLMs to review the work before you ship. | [SAFE](https://agentskillshub.top/skill/chorus-codes/chorus/) |
 | [spencermarx/open-code-review](https://github.com/spencermarx/open-code-review) | 405 | AI-powered multi-agent code review. Simulates a customizable team of Engineers performing code review with built-in discourse. | [SAFE](https://agentskillshub.top/skill/spencermarx/open-code-review/) |
 | [99xAgency/GodModeSkill](https://github.com/99xAgency/GodModeSkill) | 244 | Multi-LLM cross-review workflow for Claude Code. /work orchestrates plan/implement/bug-fix with 3 different model families voting on every gate. | [SAFE](https://agentskillshub.top/skill/99xAgency/GodModeSkill/) |
@@ -318,7 +317,7 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 | [csy-csy123/pr-review-agent-council](https://github.com/csy-csy123/pr-review-agent-council) | 88 | 学习 learn-claude-code 后的 PR Review Agent 实践项目：构建 Debate Council 多 Agent 审查、Tool Calling、结构化报告与 AI Judge 评估。 | [SAFE](https://agentskillshub.top/skill/csy-csy123/pr-review-agent-council/) |
 | [ZJunCher/mr-agent](https://github.com/ZJunCher/mr-agent) | 80 | An open-source multi-agent platform for GitLab MR code review, governance, and CI self-healing. | [SAFE](https://agentskillshub.top/skill/ZJunCher/mr-agent/) |
 | [kevinten-ai/ai-agent-agentscope-codereview](https://github.com/kevinten-ai/ai-agent-agentscope-codereview) | 79 | 基于 AgentScope Java SDK 的智能代码审查 AI Agent，同时作为 AgentScope 框架学习教程。涵盖 ReAct 模式、工具系统、多 Agent 协作等核心概念。 | [SAFE](https://agentskillshub.top/skill/kevinten-ai/ai-agent-agentscope-codereview/) |
-| [addyosmani/adverse](https://github.com/addyosmani/adverse) | 73 | Multi-agent adversarial code review for any coding agent | [SAFE](https://agentskillshub.top/skill/addyosmani/adverse/) |
+| [addyosmani/adverse](https://github.com/addyosmani/adverse) | 74 | Multi-agent adversarial code review for any coding agent | [SAFE](https://agentskillshub.top/skill/addyosmani/adverse/) |
 | [AaronZ345/codebase-argus](https://github.com/AaronZ345/codebase-argus) | 60 | Multi-agent codebase review for PRs, CI, and downstream fork syncs. | [CAUTION](https://agentskillshub.top/skill/AaronZ345/codebase-argus/) |
 | [MaxwellCCC/autonomous-qa-loop](https://github.com/MaxwellCCC/autonomous-qa-loop) | 50 | Portable fresh-agent QA loop prompt for finding bugs without biased self-checks / 通用自动 QA 循环 SKILL | [SAFE](https://agentskillshub.top/skill/MaxwellCCC/autonomous-qa-loop/) |
 | [ncoevoet/claude-review-all](https://github.com/ncoevoet/claude-review-all) | 45 | Comprehensive multi-agent code review for Claude Code | [SAFE](https://agentskillshub.top/skill/ncoevoet/claude-review-all/) |
@@ -335,9 +334,9 @@ On 2026-10-10 we ran 16 of these tools and 13 ran. Each reviewed the same 12 pul
 |---|---:|---|---|
 | [px0-ai/px0](https://github.com/px0-ai/px0) | 2.0k | px0 is a review workbench and speed-first IDE built for AI-generated code. It turns your browser into a zero-latency console with native Git and GitH… | [SAFE](https://agentskillshub.top/skill/px0-ai/px0/) |
 | [kodustech/kodus-ai](https://github.com/kodustech/kodus-ai) | 1.8k | Open source, self-hosted AI code review. Bring your own LLM. | [SAFE](https://agentskillshub.top/skill/kodustech/kodus-ai/) |
-| [miracodeai/mira](https://github.com/miracodeai/mira) | 490 | Self-hosted AI code reviewer with indexed PR reviews, walkthroughs, vulnerability scanning, dependency graphs, custom rules, and a learning loop. | [SAFE](https://agentskillshub.top/skill/miracodeai/mira/) |
+| [miracodeai/mira](https://github.com/miracodeai/mira) | 492 | Self-hosted AI code reviewer with indexed PR reviews, walkthroughs, vulnerability scanning, dependency graphs, custom rules, and a learning loop. | [SAFE](https://agentskillshub.top/skill/miracodeai/mira/) |
 | [domvwt/chatgpt-code-review](https://github.com/domvwt/chatgpt-code-review) | 288 |  | [SAFE](https://agentskillshub.top/skill/domvwt/chatgpt-code-review/) |
-| [FelixNg1022/cf_ai_code_review](https://github.com/FelixNg1022/cf_ai_code_review) | 252 | AI-powered code review application built on Cloudflare Workers | [SAFE](https://agentskillshub.top/skill/FelixNg1022/cf_ai_code_review/) |
+| [FelixNg1022/cf_ai_code_review](https://github.com/FelixNg1022/cf_ai_code_review) | 255 | AI-powered code review application built on Cloudflare Workers | [SAFE](https://agentskillshub.top/skill/FelixNg1022/cf_ai_code_review/) |
 | [HexmosTech/LiveReview](https://github.com/HexmosTech/LiveReview) | 171 | Risk-Aware AI Code Review for Business-Critical Systems | [SAFE](https://agentskillshub.top/skill/HexmosTech/LiveReview/) |
 | [seoes/proval](https://github.com/seoes/proval) | 147 | Self-Hosted LLM Code Review Agent for GitLab, Forgejo and GitHub. Local LLM support | [SAFE](https://agentskillshub.top/skill/seoes/proval/) |
 | [devarshishimpi/codra](https://github.com/devarshishimpi/codra) | 132 | Self-hosted AI code review for GitHub pull requests. | [SAFE](https://agentskillshub.top/skill/devarshishimpi/codra/) |
@@ -357,4 +356,4 @@ Open an issue with the GitHub URL. It goes through the same review as every entr
 
 ---
 
-Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-24.
+Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-25.
