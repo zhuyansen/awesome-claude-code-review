@@ -19,16 +19,6 @@
   "file": "Addepar__RedFlag.gif",
   "still": "Addepar__RedFlag.jpg"
  },
- "Aurite-ai/agent-verifier": {
-  "repo": "Aurite-ai/agent-verifier",
-  "url": "https://raw.githubusercontent.com/Aurite-ai/agent-verifier/HEAD/assets/agent_verifier.gif",
-  "alt": "demo",
-  "score": 4.75,
-  "type": "image/gif",
-  "bytes": 3256920,
-  "file": "Aurite-ai__agent-verifier.gif",
-  "still": "Aurite-ai__agent-verifier.jpg"
- },
  "Continuum-AI-Corp/Orca-Code-Review": {
   "repo": "Continuum-AI-Corp/Orca-Code-Review",
   "url": "https://raw.githubusercontent.com/Continuum-AI-Corp/Orca-Code-Review/HEAD/docs/demo-review.gif",
@@ -109,26 +99,6 @@
   "file": "Nayjest__Gito.jpg",
   "still": "Nayjest__Gito.jpg"
  },
- "ReviewStage/stage-cli": {
-  "repo": "ReviewStage/stage-cli",
-  "url": "https://raw.githubusercontent.com/ReviewStage/stage-cli/main/assets/screenshot.png",
-  "alt": "Stage CLI",
-  "score": -2.7,
-  "type": "image/png",
-  "bytes": 1853175,
-  "file": "ReviewStage__stage-cli.jpg",
-  "still": "ReviewStage__stage-cli.jpg"
- },
- "SomeStay07/code-review-agent": {
-  "repo": "SomeStay07/code-review-agent",
-  "url": "https://raw.githubusercontent.com/SomeStay07/code-review-agent/HEAD/assets/demo.gif",
-  "alt": "Code Reviewer Agent demo — review output in terminal",
-  "score": 4.75,
-  "type": "image/gif",
-  "bytes": 185329,
-  "file": "SomeStay07__code-review-agent.gif",
-  "still": "SomeStay07__code-review-agent.jpg"
- },
  "Teycir/Assumptions": {
   "repo": "Teycir/Assumptions",
   "url": "https://raw.githubusercontent.com/Teycir/Assumptions/HEAD/assets/demo.gif",
@@ -148,26 +118,6 @@
   "bytes": 124930,
   "file": "The-PR-Agent__pr-agent.jpg",
   "still": "The-PR-Agent__pr-agent.jpg"
- },
- "VirtusLab/tulip": {
-  "repo": "VirtusLab/tulip",
-  "url": "https://raw.githubusercontent.com/VirtusLab/tulip/HEAD/screens/code.png",
-  "alt": "A prose explanation interleaved with a syntax-highlighted side-by-side diff",
-  "score": -0.05,
-  "type": "image/png",
-  "bytes": 928874,
-  "file": "VirtusLab__tulip.jpg",
-  "still": "VirtusLab__tulip.jpg"
- },
- "ZephyrDeng/pi-review": {
-  "repo": "ZephyrDeng/pi-review",
-  "url": "https://raw.githubusercontent.com/ZephyrDeng/pi-review/HEAD/docs/assets/panel-live-pi.jpg",
-  "alt": "Pi Review Panel: correctness, security and testing reviewers running live with m",
-  "score": -0.25,
-  "type": "image/jpeg",
-  "bytes": 54926,
-  "file": "ZephyrDeng__pi-review.jpg",
-  "still": "ZephyrDeng__pi-review.jpg"
  },
  "agentgg-dev/agentgg": {
   "repo": "agentgg-dev/agentgg",
@@ -209,16 +159,6 @@
   "file": "buxuku__ai-code-reviewer.jpg",
   "still": "buxuku__ai-code-reviewer.jpg"
  },
- "chorus-codes/chorus": {
-  "repo": "chorus-codes/chorus",
-  "url": "https://raw.githubusercontent.com/chorus-codes/chorus/HEAD/docs/images/hero-demo.gif",
-  "alt": "Six AI reviewers streaming verdicts in parallel — Chorus running live",
-  "score": 2.2,
-  "type": "image/gif",
-  "bytes": 4599464,
-  "file": "chorus-codes__chorus.gif",
-  "still": "chorus-codes__chorus.jpg"
- },
  "codexstar69/bug-hunter": {
   "repo": "codexstar69/bug-hunter",
   "url": "https://raw.githubusercontent.com/codexstar69/bug-hunter/183e0a957bd22ea5df83741cd31e396f68b14ae5/docs/images/doc-verify-fix-plan.png",
@@ -239,16 +179,6 @@
   "file": "devagrawal09__jev-review.jpg",
   "still": "devagrawal09__jev-review.jpg"
  },
- "egma-ai/jev-code-reviewer": {
-  "repo": "egma-ai/jev-code-reviewer",
-  "url": "https://raw.githubusercontent.com/egma-ai/jev-code-reviewer/HEAD/docs/preview.png",
-  "alt": "Jev-Code-Reviewer on the demonstration PR",
-  "score": 2.0,
-  "type": "image/png",
-  "bytes": 146675,
-  "file": "egma-ai__jev-code-reviewer.jpg",
-  "still": "egma-ai__jev-code-reviewer.jpg"
- },
  "fabriziosalmi/brutal-coding-tool": {
   "repo": "fabriziosalmi/brutal-coding-tool",
   "url": "https://raw.githubusercontent.com/fabriziosalmi/brutal-coding-tool/HEAD/screenshot.png",
@@ -258,16 +188,6 @@
   "bytes": 712104,
   "file": "fabriziosalmi__brutal-coding-tool.jpg",
   "still": "fabriziosalmi__brutal-coding-tool.jpg"
- },
- "fivetaku/insane-review": {
-  "repo": "fivetaku/insane-review",
-  "url": "https://raw.githubusercontent.com/fivetaku/insane-review/HEAD/assets/hero.png",
-  "alt": "insane-review cinematic hero",
-  "score": -2.5,
-  "type": "image/png",
-  "bytes": 2174610,
-  "file": "fivetaku__insane-review.jpg",
-  "still": "fivetaku__insane-review.jpg"
  },
  "get-tmonier/argot": {
   "repo": "get-tmonier/argot",
@@ -369,16 +289,6 @@
   "file": "lohani-mohit__shipcheck.gif",
   "still": "lohani-mohit__shipcheck.jpg"
  },
- "matheusfillipe/diffler": {
-  "repo": "matheusfillipe/diffler",
-  "url": "https://raw.githubusercontent.com/matheusfillipe/diffler/HEAD/assets/demo.gif",
-  "alt": "diffler reviewing an agent's change: word-level diff highlights, an inline comme",
-  "score": 4.85,
-  "type": "image/gif",
-  "bytes": 3988294,
-  "file": "matheusfillipe__diffler.gif",
-  "still": "matheusfillipe__diffler.jpg"
- },
  "mikker/semantic-review": {
   "repo": "mikker/semantic-review",
   "url": "https://raw.githubusercontent.com/mikker/semantic-review/HEAD/semantic-review.webp",
@@ -429,16 +339,6 @@
   "file": "openqa-cn__codexqa.jpg",
   "still": "openqa-cn__codexqa.jpg"
  },
- "persiyanov/herdr-reviewr": {
-  "repo": "persiyanov/herdr-reviewr",
-  "url": "https://raw.githubusercontent.com/persiyanov/herdr-reviewr/HEAD/assets/demo.gif",
-  "alt": "demo",
-  "score": 4.8,
-  "type": "image/gif",
-  "bytes": 228233,
-  "file": "persiyanov__herdr-reviewr.gif",
-  "still": "persiyanov__herdr-reviewr.jpg"
- },
  "presubmit/ai-reviewer": {
   "repo": "presubmit/ai-reviewer",
   "url": "https://raw.githubusercontent.com/presubmit/ai-reviewer/main/assets/review_example_3.png",
@@ -458,16 +358,6 @@
   "bytes": 251234,
   "file": "puemos__lareview.jpg",
   "still": "puemos__lareview.jpg"
- },
- "qiniu/reviewbot": {
-  "repo": "qiniu/reviewbot",
-  "url": "https://raw.githubusercontent.com/qiniu/reviewbot/HEAD/docs/static/issue-comment.png",
-  "alt": "Issue Comment",
-  "score": -0.15,
-  "type": "image/png",
-  "bytes": 119182,
-  "file": "qiniu__reviewbot.jpg",
-  "still": "qiniu__reviewbot.jpg"
  },
  "spencermarx/open-code-review": {
   "repo": "spencermarx/open-code-review",
@@ -509,26 +399,6 @@
   "file": "syabro__rejudge.gif",
   "still": "syabro__rejudge.jpg"
  },
- "tanviet12/vbsec": {
-  "repo": "tanviet12/vbsec",
-  "url": "https://raw.githubusercontent.com/tanviet12/vbsec/HEAD/docs/images/sample-report.png",
-  "alt": "vbsec report: verdict FAIL, table of 6 critical issues",
-  "score": -0.75,
-  "type": "image/png",
-  "bytes": 200720,
-  "file": "tanviet12__vbsec.jpg",
-  "still": "tanviet12__vbsec.jpg"
- },
- "taovc/pr-cockpit": {
-  "repo": "taovc/pr-cockpit",
-  "url": "https://raw.githubusercontent.com/taovc/pr-cockpit/HEAD/docs/media/demo.gif",
-  "alt": "Pull a repo",
-  "score": 4.65,
-  "type": "image/gif",
-  "bytes": 2396279,
-  "file": "taovc__pr-cockpit.gif",
-  "still": "taovc__pr-cockpit.jpg"
- },
  "tirth8205/code-review-graph": {
   "repo": "tirth8205/code-review-graph",
   "url": "https://raw.githubusercontent.com/tirth8205/code-review-graph/HEAD/diagrams/diagram1_before_vs_after.png",
@@ -558,26 +428,6 @@
   "bytes": 112565,
   "file": "truskovskiyk__pr-reviewer.jpg",
   "still": "truskovskiyk__pr-reviewer.jpg"
- },
- "umputun/revmux": {
-  "repo": "umputun/revmux",
-  "url": "https://raw.githubusercontent.com/umputun/revmux/HEAD/site/assets/screenshot-run.webp",
-  "alt": "revmux running four agents, shown as a terminal overlay above the session that l",
-  "score": -2.6,
-  "type": "image/webp",
-  "bytes": 185948,
-  "file": "umputun__revmux.jpg",
-  "still": "umputun__revmux.jpg"
- },
- "verabravo/diffback": {
-  "repo": "verabravo/diffback",
-  "url": "https://raw.githubusercontent.com/verabravo/diffback/main/docs/screenshot-diff-view.png",
-  "alt": "diffback diff view with syntax highlighting",
-  "score": -2.5,
-  "type": "image/png",
-  "bytes": 145486,
-  "file": "verabravo__diffback.jpg",
-  "still": "verabravo__diffback.jpg"
  },
  "zanetworker/highstakes": {
   "repo": "zanetworker/highstakes",
