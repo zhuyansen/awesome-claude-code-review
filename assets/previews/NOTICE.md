@@ -28,7 +28,6 @@ authors and stay under the license of the project they come from. To have one re
 | `Gil2015__code-gate.jpg` | [Gil2015/code-gate](https://github.com/Gil2015/code-gate) | MIT | [source](https://raw.githubusercontent.com/Gil2015/code-gate/HEAD/assets/review.png) |
 | `gitbito__CodeReviewAgent.jpg` | [gitbito/CodeReviewAgent](https://github.com/gitbito/CodeReviewAgent) | MIT | [source](https://i.imgur.com/iUFnfuK.png) |
 | `hyhmrright__brooks-lint.gif` | [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) | MIT | [source](https://raw.githubusercontent.com/hyhmrright/brooks-lint/HEAD/assets/demo.gif) |
-| `imDarshanGK__AI-dev-assistant.jpg` | [imDarshanGK/AI-dev-assistant](https://github.com/imDarshanGK/AI-dev-assistant) | MIT | [source](https://raw.githubusercontent.com/imDarshanGK/AI-dev-assistant/HEAD/assets/preview.png) |
 | `in-the-loop-labs__pair-review.jpg` | [in-the-loop-labs/pair-review](https://github.com/in-the-loop-labs/pair-review) | Apache-2.0 | [source](https://raw.githubusercontent.com/in-the-loop-labs/pair-review/main/docs/screenshot.png) |
 | `Integral-Healthcare__robin-ai-reviewer.jpg` | [Integral-Healthcare/robin-ai-reviewer](https://github.com/Integral-Healthcare/robin-ai-reviewer) | MIT | [source](https://raw.githubusercontent.com/Integral-Healthcare/robin-ai-reviewer/HEAD/assets/robin.png) |
 | `itsmesherry__claude-audit.gif` | [itsmesherry/claude-audit](https://github.com/itsmesherry/claude-audit) | MIT | [source](https://raw.githubusercontent.com/itsmesherry/claude-audit/HEAD/media/demo.gif) |
